@@ -10,8 +10,21 @@ You can install it from the Python Package Index or straight from your CLI with 
 Baston requires Pygame in order to work, and once you have imported both of them, you can run functions straight from Baston
 
 
-This project started out as the backend for a video game that I was going to make with some friends, and it ended up becoming a lot more than that! Baston is still in its infancy, and a lot of what's planned for the future can be found in baston.py
+This project started out as the backend for a video game that I was going to make with some friends, and it ended up becoming a lot more than that! Baston is still in its infancy, and a lot of what's planned for the future can be found in the comments
 
+Baston can:
+
+Create rectangles
+
+Create circles
+
+Create triangles
+
+Use moves
+
+Do hitbox collisions
+
+And more!
 
 Check baston.py for a full list of functions
 
